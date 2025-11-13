@@ -1,0 +1,81 @@
+/* Reset base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: black;
+}
+
+/* Contenitore centrale */
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* HEADER */
+.main-header {
+    background-color: white;
+    border-bottom: 1px solid rgb(233, 232, 232);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 0;
+}
+
+/* Logo */
+.logo-area img {
+    height: 24px; /* avvicina allo screenshot */
+}
+
+/* Menu centrale */
+.main-nav {
+    display: flex;
+    gap: 24px;
+    margin-left: 40px;
+    flex: 1; /* occupa lo spazio tra logo e azioni */
+}
+
+.main-nav a {
+    font-size: 14px;
+    text-decoration: none;
+    color: black;
+}
+
+/* Azioni a destra */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+}
+
+.header-actions a {
+    font-size: 14px;
+    text-decoration: none;
+    color: #000;
+}
+
+/* Bottoni */
+.btn {
+    padding: 8px 16px;
+    border-radius: 3px;
+    border: 1px solid transparent;
+    font-weight: 500;
+}
+
+.btn-ghost {
+    border-color: black;
+}
+
+.btn-primary {
+    background-color: blue;
+    color: whitesmoke;
+}
